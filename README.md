@@ -1,3 +1,5 @@
+
+
 # Shopee Product Scraper
 
 Scrape Data & Images From Marketplace Shopee
@@ -37,10 +39,10 @@ const scrape = new shopeeScraper({
 
 ## Executing Shell Commands
 
-node scrape '{storename}'
+node scrape.js '{storename}'
 
 ```bash
-$ node scrape 'samsung.official'
+$ node scrape.js 'samsung.official'
 ```
 
 ## License
